@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <Button android:text="Ir a Pestaña 1" android:onClick="abrirTab1"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:text="Ir a Pestaña 2" android:onClick="abrirTab2"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:text="Ir a Pestaña 3" android:onClick="abrirTab3"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:text="Ir a Pestaña 4" android:onClick="abrirTab4"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

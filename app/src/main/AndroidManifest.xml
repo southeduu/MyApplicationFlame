@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.myapplicationflame">
+
+    <application
+        android:label="FlameApp"
+        android:theme="@style/Theme.MyApplicationFlame">
+
+        <activity android:name=".Tab4Activity" />
+        <activity android:name=".Tab3Activity" />
+        <activity android:name=".Tab2Activity" />
+        <activity android:name=".Tab1Activity" />
+        <activity android:name=".MenuActivity" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
