@@ -9,9 +9,14 @@ public class Tab4Activity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_tab4);
+        setContentView(R.layout.activity_tab4); // Usa el nuevo diseño
     }
 
-    public void atras(View v) { startActivity(new Intent(this, Tab3Activity.class)); }
-    public void volverMenu(View v) { startActivity(new Intent(this, MenuActivity.class)); }
+    public void atras(View v) {
+        startActivity(new Intent(this, Tab3Activity.class));
+    }
+
+    public void volverMenu(View v) {
+        startActivity(new Intent(this, MenuActivity.class));
+    }
 }
